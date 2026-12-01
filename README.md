@@ -9,7 +9,7 @@
 ### 💻 About Me
 
 - 🎓 Computer Engineering Student at METU
-- 🔬 Currently working on robotics, and computer vision  
+- 🔬 Currently working on robotics, autonomous systems and computer vision  
 
 ---
 
