@@ -17,9 +17,6 @@
   <a href="mailto:kekecmehmett@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://github.com/kekecmehmet/kekecmehmet/blob/main/mehmet_kekec_cv.pdf">
-    <img src="https://img.shields.io/badge/Resume%20%2F%20CV-4285F4?style=flat&logo=googledocs&logoColor=white" alt="CV"/>
-  </a>
 </p>
 
 ---
@@ -36,18 +33,9 @@
 
 ## ⚙️ Tech Stack
 
-<table width="100%">
+<table width="150%">
 <tr>
-<td width="50%" valign="top">
-
-### 💻 Programming Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
+<td width="460" valign="top">
 
 ### 🧠 AI & Computer Vision
 
@@ -57,9 +45,7 @@
 ![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat&logo=ultralytics&logoColor=white)
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="460" valign="top">
 
 ### 🤖 Robotics & Autonomous Systems
 
@@ -70,7 +56,18 @@
 ![CAN](https://img.shields.io/badge/CAN%20Bus-555555?style=flat)
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td width="460" valign="top">
+
+### 📱 Mobile Development
+
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+
+</td>
+<td width="460" valign="top">
 
 ### 📊 Mathematical Optimization
 
@@ -80,7 +77,7 @@
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="460" valign="top">
 
 ### 🛠️ Development Tools
 
@@ -91,13 +88,13 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
 </td>
-<td width="50%" valign="top">
+<td width="460" valign="top">
 
-### 📱 Mobile Development
+### 💻 Programming Languages
 
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
 
 </td>
 </tr>
@@ -170,6 +167,5 @@ Representation learning and sequence analysis for identifying disease-associated
 <p align="center">
   <a href="https://kekecmehmet.github.io/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/mehmet-kekec/">LinkedIn</a> ·
-  <a href="mailto:kekecmehmett@gmail.com">Email</a> ·
-  <a href="https://github.com/kekecmehmet/kekecmehmet/blob/main/mehmet_kekec_cv.pdf">CV</a>
+  <a href="mailto:kekecmehmett@gmail.com">Email</a>
 </p>
