@@ -36,18 +36,30 @@
 
 ## ⚙️ Tech Stack
 
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
 ### 💻 Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
 
-### 🧠 Artificial Intelligence & Computer Vision
+</td>
+<td width="50%" valign="top">
+
+### 🧠 AI & Computer Vision
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
 ![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat&logo=ultralytics&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 🤖 Robotics & Autonomous Systems
 
@@ -57,10 +69,18 @@
 ![Jetson](https://img.shields.io/badge/NVIDIA%20Jetson-76B900?style=flat&logo=nvidia&logoColor=white)
 ![CAN](https://img.shields.io/badge/CAN%20Bus-555555?style=flat)
 
+</td>
+<td width="50%" valign="top">
+
 ### 📊 Mathematical Optimization
 
 ![Pyomo](https://img.shields.io/badge/Pyomo-3776AB?style=flat)
 ![HiGHS](https://img.shields.io/badge/HiGHS-2563EB?style=flat)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 🛠️ Development Tools
 
@@ -70,11 +90,18 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
+</td>
+<td width="50%" valign="top">
+
 ### 📱 Mobile Development
 
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+
+</td>
+</tr>
+</table>
 
 ---
 
