@@ -20,7 +20,7 @@
 </p>
 
 ---
-
+[![GitHub Streak](https://github-streak-bijay-shre-stha.vercel.app/api/streak-image?username=kekecmehmet&theme=default)](https://github-streak-bijay-shre-stha.vercel.app/kekecmehmet)
 ## 💻 About Me
 
 - 🎓 Computer Engineering undergraduate at Middle East Technical University (METU).
